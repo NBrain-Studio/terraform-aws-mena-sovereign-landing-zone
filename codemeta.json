@@ -1,0 +1,67 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "identifier": "github:NBrain-Studio/terraform-aws-mena-sovereign-landing-zone",
+  "name": "terraform-aws-mena-sovereign-landing-zone: OpenTofu/Terraform AWS MENA Sovereign Module",
+  "codeRepository": "https://github.com/NBrain-Studio/terraform-aws-mena-sovereign-landing-zone",
+  "url": "https://nbra.in/",
+  "version": "1.0.0",
+  "dateCreated": "2026-12-06",
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "license": "https://spdx.org/licenses/MIT",
+  "description": "OpenTofu and Terraform Registry-compliant AWS landing zone module enforcing Middle East residency, KMS rotation, and private audit encryption.",
+  "programmingLanguage": [
+    "HCL"
+  ],
+  "keywords": [
+    "terraform",
+    "opentofu",
+    "aws",
+    "mena",
+    "pdpl",
+    "hipaa",
+    "sovereign-cloud",
+    "nbrain"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0005-5836-2631",
+      "givenName": "Nadeem Mohamed",
+      "familyName": "Badr El-Din",
+      "alternateName": [
+        "Eng. Nadeem Badr",
+        "Nadeem Badr",
+        "م. نديم محمد بدر الدين"
+      ],
+      "url": "https://nadeembadr.com/about/",
+      "sameAs": [
+        "https://orcid.org/0009-0005-5836-2631",
+        "https://scholar.google.com/citations?user=syoapysAAAAJ",
+        "https://nadeembadr.com/"
+      ],
+      "affiliation": {
+        "@type": "Organization",
+        "name": "NBrain",
+        "url": "https://nbra.in/"
+      }
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "NBrain",
+    "url": "https://nbra.in/",
+    "sameAs": [
+      "https://github.com/NBrain-Studio",
+      "https://nbra.in/"
+    ]
+  },
+  "referencePublication": [
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "https://doi.org/10.5281/zenodo.24876434",
+      "name": "Saudi ZATCA Phase 2 & Model Context Protocol (MCP) Reference Architecture"
+    }
+  ]
+}
